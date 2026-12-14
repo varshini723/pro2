@@ -1,4 +1,4 @@
-rom sklearn.linear_model import LogisticRegression
+from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
 from preprocess1 import preprocess_data
 
@@ -21,4 +21,3 @@ def train_model():
 
 if __name__ == "__main__":
     train_model()
-
